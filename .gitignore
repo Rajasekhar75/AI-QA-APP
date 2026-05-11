@@ -1,0 +1,26 @@
+# Python Virtual Environment
+
+venv/
+
+# Logs
+
+logs/
+*.log
+
+# Python Cache Files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+
+# IDE / Editor Files
+
+.vscode/
+.idea/
+
+# Streamlit Cache
+
+.streamlit/
+
